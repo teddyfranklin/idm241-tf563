@@ -41,6 +41,7 @@ const rerollControl = document.querySelector('.rerollControl');
 const pauseControl = document.querySelector('.pauseControl');
 const nextControl = document.querySelector('.nextControl');
 const endControl = document.querySelector('.endControl');
+const pauseLabel = pauseControl.querySelector('.pauseLabel');
 
 const session = { index: 1, rerollsLeft: MAX_REROLLS, paused: false, loading: false };
 
@@ -52,7 +53,7 @@ function render() {
     rerollControl.disabled = session.rerollsLeft === 0 || session.loading;
     backControl.disabled = session.index <= 1 || session.loading;
     nextControl.disabled = session.index >= TOTAL_IMAGES || session.loading;
-    pauseControl.textContent = session.paused ? 'Play' : 'Pause';
+    pauseLabel.textContent = session.paused ? 'Play' : 'Pause';
     pauseControl.setAttribute('aria-pressed', String(session.paused));
 }
 

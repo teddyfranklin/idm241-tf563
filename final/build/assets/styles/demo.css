@@ -365,9 +365,27 @@
     color: var(--demo-black);
     font: inherit;
     letter-spacing: inherit;
+    /* Equal-width digits so "Reroll (3)" to "Reroll (0)" keeps one width */
+    font-variant-numeric: tabular-nums;
     white-space: nowrap;
     cursor: pointer;
     transition: background-color 150ms ease-in-out, color 150ms ease-in-out;
+}
+
+/* Pause/Play: a hidden "Pause" sits under the label so the button
+   keeps the wider word's width when it switches to "Play" */
+.pauseControl {
+    display: inline-grid;
+    place-items: center;
+}
+
+.pauseLabel,
+.labelSizer {
+    grid-area: 1 / 1;
+}
+
+.labelSizer {
+    visibility: hidden;
 }
 
 .controls button + button {
