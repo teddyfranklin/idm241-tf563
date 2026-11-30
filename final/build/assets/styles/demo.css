@@ -199,3 +199,200 @@
 .startButton:active {
     transform: scale(0.8);
 }
+
+/* ---------- Shared tokens for the final-build objects ---------- */
+/* Lets the home title's black sweep animate smoothly */
+@property --sweep {
+    syntax: '<percentage>';
+    inherits: true;
+    initial-value: 0%;
+}
+
+:root {
+    --demo-accent: #8f8eac;
+    --demo-accent-hover: #d1d0e8;
+}
+
+/* ---------- Image filter checkboxes ---------- */
+.filters {
+    box-sizing: border-box;
+    width: 382.46px;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    font-size: 16px;
+    letter-spacing: 0.02em;
+}
+
+.filters legend {
+    margin-bottom: 10px;
+    padding: 0;
+    font-size: 20px;
+}
+
+.filterOption {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 20px;
+    cursor: pointer;
+}
+
+.filterOption + .filterOption {
+    margin-top: 3px;
+}
+
+/* Lavender on hover; a purple square grows from the centre when checked */
+.checkbox {
+    appearance: none;
+    position: relative;
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    border: 1px solid var(--demo-black);
+    border-radius: 0;
+    background: var(--demo-white);
+    cursor: pointer;
+    transition: background-color 150ms ease-in-out;
+}
+
+.checkbox::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--demo-accent);
+    transform: scale(0);
+    transition: transform 250ms ease-in-out;
+}
+
+.checkbox:checked::before {
+    transform: scale(1);
+}
+
+.filterOption:hover .checkbox {
+    background: var(--demo-accent-hover);
+}
+
+.checkbox:focus-visible {
+    outline: 2px solid var(--demo-accent);
+    outline-offset: 2px;
+}
+
+/* ---------- Home button (title in the purple header bar) ---------- */
+.topbar {
+    box-sizing: border-box;
+    width: 846.993px;
+    max-width: 100%;
+    height: 79px;
+    display: flex;
+    align-items: center;
+    padding: 0 26px;
+    background: var(--demo-accent);
+    overflow: hidden;
+}
+
+.home {
+    --sweep: 0%;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-family: 'Merriweather', Georgia, serif;
+    font-size: clamp(24px, 5vw, 36px);
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: --sweep 600ms ease-in-out;
+}
+
+/* Black sweeps across the white text from left to right */
+.homeLabel {
+    display: inline-block;
+    color: transparent;
+    background: linear-gradient(to right,
+        var(--demo-black) calc(var(--sweep) - 70%),
+        var(--demo-white) var(--sweep));
+    -webkit-background-clip: text;
+    background-clip: text;
+    transform-origin: left center;
+    transition: transform 150ms ease-out;
+}
+
+.home:hover,
+.home:focus-visible {
+    --sweep: 170%;
+}
+
+/* Pressed: 36px to 32px and nudged 17px right */
+.home:active .homeLabel {
+    transform: translateX(17px) scale(0.889);
+}
+
+.home:focus-visible {
+    outline: 2px solid var(--demo-white);
+    outline-offset: 4px;
+}
+
+/* ---------- Image buttons (session control bar) ---------- */
+.imageButtons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 16px;
+    letter-spacing: 0.02em;
+}
+
+.imageProgress {
+    margin: 0 0 8px;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.controls {
+    display: flex;
+    max-width: 100%;
+    overflow-x: auto;
+    border-bottom: 1px solid var(--demo-black);
+}
+
+.controls button {
+    height: 43px;
+    padding: 0 10px;
+    border: 1px solid var(--demo-black);
+    border-bottom: 0;
+    background: var(--demo-white);
+    color: var(--demo-black);
+    font: inherit;
+    letter-spacing: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 150ms ease-in-out, color 150ms ease-in-out;
+}
+
+.controls button + button {
+    border-left: 0;
+}
+
+/* Lavender on hover, and Pause/Play stays lavender while paused */
+.controls button:is(:hover, [aria-pressed="true"]):not(:disabled) {
+    background: var(--demo-accent);
+    color: var(--demo-white);
+}
+
+/* Darker and pushed in while pressed */
+.controls button:active:not(:disabled) {
+    background: var(--demo-purple);
+    color: var(--demo-white);
+    box-shadow: inset 0 2px 0 rgba(0, 0, 0, 0.25);
+}
+
+.controls button:disabled {
+    color: rgba(0, 0, 0, 0.35);
+    cursor: default;
+}
+
+.controls button:focus-visible {
+    outline: 2px solid var(--demo-accent);
+    outline-offset: 2px;
+}
