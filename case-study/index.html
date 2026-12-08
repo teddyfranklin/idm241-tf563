@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="/final/assets/styles/main.css">
 </head>
 <body>
-    <a href="#overviewHeading" class="skip">skip to content</a>
+    <a href="#heroHeading" class="skip">skip to content</a>
 
     <header class="pageHeader">
         <h1 class="pageTitle"><span class="titleCourse">UXID-241:</span> <span class="titleName">MICROINTERACTIONS</span></h1>
@@ -22,7 +22,8 @@
 
     <main>
         <div class="writing">
-            <section class="heroSection" aria-label="Hero image">
+            <section class="heroSection" aria-labelledby="heroHeading">
+                <h2 class="sectionHeading" id="heroHeading" tabindex="0">Hero Image</h2>
                 <div class="media">
                     <img src="/case-study/assets/images/originalInterface.png" alt="The original Wikipedia Art Reference setup screen, with a purple title bar, category and session selection fields, image filter checkboxes, and a Start session button" width="2902" height="1408">
                 </div>
@@ -36,7 +37,7 @@
             </section>
 
             <section aria-labelledby="contextHeading">
-                <h2 class="sectionHeading" id="contextHeading" tabindex="0">Context and Challenges</h2>
+                <h2 class="sectionHeading" id="contextHeading" tabindex="0">Context &amp; Challenges</h2>
                 <div class="sectionBody">
                     <h3>Background</h3>
                     <p>For my final project, I chose to flesh out the microinteractions for Wikipedia Art Reference, a personal project that I’ve been working on for the past several months. The site is designed to let users select a category and be shown random images related to said category for them to draw in sessions. Its original interface completely lacked microinteractions, meaning there was much room for improvement. I have been working on this project for months in total but the microinteractions themselves were developed over the course of about 5 weeks.</p>
@@ -60,36 +61,41 @@
                     <h3>Wireframes</h3>
                     <p>Much of the design work done in this class was visually designed/prototyped in Figma then handed off to Claude for web implementation. Below is a screenshot of the Figma wireframe for the site.</p>
                     <!-- TODO: add screenshot of the Figma wireframe -->
+                    <h3>Final Project</h3>
+                    <p>The addition of microinteractions to the site adds some much needed visual flair to keep artists engaged. It contains 5 separate microinteractions.</p>
                 </div>
             </section>
 
-            <section aria-labelledby="finalHeading">
-                <h2 class="sectionHeading" id="finalHeading" tabindex="0">Final Project</h2>
+            <section aria-labelledby="solutionHeading">
+                <h2 class="sectionHeading" id="solutionHeading" tabindex="0">The Solution</h2>
                 <div class="sectionBody">
-                    <p>The addition of microinteractions to the site adds some much needed visual flair to keep artists engaged. It contains 5 separate microinteractions.</p>
-                    <h3>The Solution</h3>
                     <p>Here is a link to the final site version <strong>with</strong> microinteractions: <a href="https://wikidrawingreference.vercel.app/versions/curated">wikidrawingreference.vercel.app/versions/curated</a></p>
-                    <h4>Category Selection</h4>
+                    <h3>Category Selection</h3>
                     <ul>
                         <li>The dropdown button fades from white to black on hover, and clicking it slides the category menu down over 400ms while its chevron rotates 180 degrees.</li>
                     </ul>
-                    <h4>Start Session</h4>
+                    <h3>Start Session</h3>
                     <ul>
                         <li>On hover, the button fills with #7675A0 from left to right, turning its text white, and holding the click shrinks it to .8 scale before the session starts.</li>
                     </ul>
-                    <h4>Image Filter Checkbox</h4>
+                    <h3>Image Filter Checkbox</h3>
                     <ul>
                         <li>Unchecked boxes tint #D1D0E8 on hover, and clicking grows a #8F8EAC square out from the center to show the filter is on, shrinking it back when turned off.</li>
                     </ul>
-                    <h4>Home Button</h4>
+                    <h3>Home Button</h3>
                     <ul>
                         <li>Hovering the title sweeps black across it from left to right, and pressing it shrinks and shifts the title so it looks pushed in before returning to the setup screen.</li>
                     </ul>
-                    <h4>Image Buttons</h4>
+                    <h3>Image Buttons</h3>
                     <ul>
                         <li>The Back, Reroll, Pause/Play, Next, and End buttons fill #8F8EAC on hover and a darker #7675A0 when pressed, with Play staying filled while paused and Reroll counting down.</li>
                     </ul>
-                    <h3>The Results</h3>
+                </div>
+            </section>
+
+            <section aria-labelledby="resultsHeading">
+                <h2 class="sectionHeading" id="resultsHeading" tabindex="0">The Results</h2>
+                <div class="sectionBody">
                     <p>I think the project was generally a success although it could be pushed much farther as the site continues to develop. The site’s features, layout, and visual identity are continually changing so the success of these microinteractions may not be applicable if the site were to take a drastically different turn. I am continually documenting the site and now have microinteractions that will develop along with the site in general. In the future, I would try to have a clearer definition of what I want the site’s UX to be like before adding visual flourishes such as microinteractions.</p>
                 </div>
             </section>
