@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/final/assets/styles/main.css">
+</head>
+<body>
+    <a href="#overviewHeading" class="skip">skip to content</a>
+
+    <header class="pageHeader">
+        <h1 class="pageTitle"><span class="titleCourse">UXID-241:</span> <span class="titleName">MICROINTERACTIONS</span></h1>
+    </header>
+
+    <div class="alphaBlock">
+        <h2 class="alphaHeading">Case Study</h2>
+    </div>
+
+    <main>
+        <div class="writing">
+            <section aria-labelledby="overviewHeading">
+                <h2 class="sectionHeading" id="overviewHeading" tabindex="0">Overview</h2>
+                <div class="sectionBody">
+                    <p>Wikipedia Art Reference is a personal project that gives artists random images from a chosen category to draw from in timed sessions. Its original interface had no microinteractions at all. Over about 5 weeks, I designed and built 5 microinteractions to give its visually minded users immediate, satisfying feedback.</p>
+                </div>
+            </section>
+
+            <section aria-labelledby="contextHeading">
+                <h2 class="sectionHeading" id="contextHeading" tabindex="0">Context and Challenges</h2>
+                <div class="sectionBody">
+                    <h3>Background</h3>
+                    <p>For my final project, I chose to flesh out the microinteractions for Wikipedia Art Reference, a personal project that I’ve been working on for the past several months. The site is designed to let users select a category and be shown random images related to said category for them to draw in sessions. Its original interface completely lacked microinteractions, meaning there was much room for improvement. I have been working on this project for months in total but the microinteractions themselves were developed over the course of about 5 weeks.</p>
+                    <h3>The Problem</h3>
+                    <p>The original site’s interface lacked any sort of animation or microinteraction. It was a static tool in desperate need of features that give users immediate feedback. This point is especially important since its audience is full of visually-oriented users.</p>
+                    <h3>Goals &amp; Objectives</h3>
+                    <p>A number of microinteractions that fulfills the specifications for this class and makes artists happy to use the site are the main objectives for this project.</p>
+                </div>
+            </section>
+
+            <section aria-labelledby="processHeading">
+                <h2 class="sectionHeading" id="processHeading" tabindex="0">Process &amp; Insight</h2>
+                <div class="sectionBody">
+                    <p>Adding microinteractions to this Wikipedia Art Reference was a solo endeavor taken to fulfill the requirements of IDM-241.</p>
+                    <h3>Target Users</h3>
+                    <p>The site is designed for artists looking to practice their skills through timed drawing sessions. This demographic is uniquely attuned to visual style, so careful attention must be paid to the visual design of this interface.</p>
+                    <h3>Design Iterations</h3>
+                    <p>Previous iterations of the site are quite barebones as I was mainly focused on functionality. Below are some screenshots of previous iterations.</p>
+                    <!-- TODO: add screenshots of previous iterations -->
+                    <p>Here is a link to the site without microinteractions: <a href="https://wikidrawingreference.vercel.app/versions/curated-static">wikidrawingreference.vercel.app/versions/curated-static</a></p>
+                    <h3>Wireframes</h3>
+                    <p>Much of the design work done in this class was visually designed/prototyped in Figma then handed off to Claude for web implementation. Below is a screenshot of the Figma wireframe for the site.</p>
+                    <!-- TODO: add screenshot of the Figma wireframe -->
+                </div>
+            </section>
+
+            <section aria-labelledby="finalHeading">
+                <h2 class="sectionHeading" id="finalHeading" tabindex="0">Final Project</h2>
+                <div class="sectionBody">
+                    <p>The addition of microinteractions to the site adds some much needed visual flair to keep artists engaged. It contains 5 separate microinteractions.</p>
+                    <h3>The Solution</h3>
+                    <p>Here is a link to the final site version with microinteractions: <a href="https://wikidrawingreference.vercel.app/versions/curated">wikidrawingreference.vercel.app/versions/curated</a></p>
+                    <h4>Category Selection</h4>
+                    <ul>
+                        <li>The dropdown button fades from white to black on hover, and clicking it slides the category menu down over 400ms while its chevron rotates 180 degrees.</li>
+                    </ul>
+                    <h4>Start Session</h4>
+                    <ul>
+                        <li>On hover, the button fills with #7675A0 from left to right, turning its text white, and holding the click shrinks it to .8 scale before the session starts.</li>
+                    </ul>
+                    <h4>Image Filter Checkbox</h4>
+                    <ul>
+                        <li>Unchecked boxes tint #D1D0E8 on hover, and clicking grows a #8F8EAC square out from the center to show the filter is on, shrinking it back when turned off.</li>
+                    </ul>
+                    <h4>Home Button</h4>
+                    <ul>
+                        <li>Hovering the title sweeps black across it from left to right, and pressing it shrinks and shifts the title so it looks pushed in before returning to the setup screen.</li>
+                    </ul>
+                    <h4>Image Buttons</h4>
+                    <ul>
+                        <li>The Back, Reroll, Pause/Play, Next, and End buttons fill #8F8EAC on hover and a darker #7675A0 when pressed, with Play staying filled while paused and Reroll counting down.</li>
+                    </ul>
+                    <h3>The Results</h3>
+                    <p>I think the project was generally a success although it could be pushed much farther as the site continues to develop. The site’s features, layout, and visual identity are continually changing so the success of these microinteractions may not be applicable if the site were to take a drastically different turn. I am continually documenting the site and now have microinteractions that will develop along with the site in general. In the future, I would try to have a clearer definition of what I want the site’s UX to be like before adding visual flourishes such as microinteractions.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>

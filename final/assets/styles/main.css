@@ -171,6 +171,8 @@ ul {
 
 a {
     color: inherit;
+    /* long URLs wrap instead of running off narrow screens */
+    overflow-wrap: anywhere;
 }
 
 /* Final assets */
